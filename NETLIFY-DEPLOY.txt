@@ -1,0 +1,10 @@
+HRIDVAE NATURALS — NETLIFY DEPLOY
+
+1. Upload this entire project folder to a GitHub repository (not just the artifacts folder).
+2. In Netlify choose Add new site > Import an existing project and connect that repository.
+3. Build settings are read from netlify.toml:
+   Build command: corepack enable && pnpm install --no-frozen-lockfile && pnpm --filter @workspace/hridvae-naturals build
+   Publish directory: artifacts/hridvae-naturals/dist/public
+4. Deploy.
+
+This is the React/Vite frontend. The hair assessment, localStorage, PDF and WhatsApp features run in the browser; the included API server is not required for this frontend deployment.
