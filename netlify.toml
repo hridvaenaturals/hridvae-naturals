@@ -1,10 +1,10 @@
 [build]
-  command = "corepack enable && pnpm install --no-frozen-lockfile && pnpm --filter @workspace/hridvae-naturals build"
-  publish = "artifacts/hridvae-naturals/dist/public"
+  command = "npm run build"
+  publish = "dist"
+  functions = "netlify/functions"
 
 [build.environment]
   NODE_VERSION = "20"
-  BASE_PATH = "/"
 
 [[redirects]]
   from = "/*"
